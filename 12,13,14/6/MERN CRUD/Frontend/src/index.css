@@ -1,0 +1,15 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #eeeeee;
+}
+
+h1 {
+  color: #222;
+  margin-bottom: 20px;
+}
+
+h2,
+p {
+  margin: 0;
+}

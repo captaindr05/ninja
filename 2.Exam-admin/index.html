@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exam Admin Dashboard</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container-fluid">
+    <div class="row">
+      <div class="col-md-2 sidebar p-3">
+        <h3 class="text-white mb-4">Exam Admin</h3>
+        <ul class="nav flex-column">
+          <li class="nav-item"><a href="#" class="nav-link active">Dashboard</a></li>
+          <li class="nav-item"><a href="#" class="nav-link">Students</a></li>
+          <li class="nav-item"><a href="#" class="nav-link">Exams</a></li>
+          <li class="nav-item"><a href="#" class="nav-link">Results</a></li>
+          <li class="nav-item"><a href="#" class="nav-link">Schedule</a></li>
+          <li class="nav-item"><a href="#" class="nav-link">Settings</a></li>
+        </ul>
+      </div>
+
+      <div class="col-md-10 p-4">
+        <div class="top-box mb-4">
+          <div class="row align-items-center">
+            <div class="col-md-6">
+              <h2>Exam Admin Dashboard</h2>
+            </div>
+            <div class="col-md-6 text-md-end">
+              <input type="text" class="form-control search-box" placeholder="Search">
+            </div>
+          </div>
+        </div>
+
+        <div class="row mb-4">
+          <div class="col-md-3 col-sm-6 mb-3">
+            <div class="card-box blue-box">
+              <h5>Total Students</h5>
+              <h3>500</h3>
+            </div>
+          </div>
+          <div class="col-md-3 col-sm-6 mb-3">
+            <div class="card-box green-box">
+              <h5>Total Exams</h5>
+              <h3>12</h3>
+            </div>
+          </div>
+          <div class="col-md-3 col-sm-6 mb-3">
+            <div class="card-box orange-box">
+              <h5>Results Published</h5>
+              <h3>8</h3>
+            </div>
+          </div>
+          <div class="col-md-3 col-sm-6 mb-3">
+            <div class="card-box red-box">
+              <h5>Pending Exams</h5>
+              <h3>4</h3>
+            </div>
+          </div>
+        </div>
+
+        <div class="table-section">
+          <h4 class="mb-3">Upcoming Exam Schedule</h4>
+          <div class="table-responsive">
+            <table class="table table-bordered">
+              <thead>
+                <tr>
+                  <th>Exam ID</th>
+                  <th>Subject</th>
+                  <th>Date</th>
+                  <th>Time</th>
+                  <th>Class</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>EX101</td>
+                  <td>Mathematics</td>
+                  <td>15/05/2026</td>
+                  <td>10:00 AM</td>
+                  <td>BCA I</td>
+                </tr>
+                <tr>
+                  <td>EX102</td>
+                  <td>Physics</td>
+                  <td>16/05/2026</td>
+                  <td>11:00 AM</td>
+                  <td>BSc I</td>
+                </tr>
+                <tr>
+                  <td>EX103</td>
+                  <td>Web Technology</td>
+                  <td>17/05/2026</td>
+                  <td>9:30 AM</td>
+                  <td>BCA II</td>
+                </tr>
+                <tr>
+                  <td>EX104</td>
+                  <td>Database</td>
+                  <td>18/05/2026</td>
+                  <td>1:00 PM</td>
+                  <td>BCA III</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>College Admin Dashboard</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container-fluid">
+    <div class="row">
+      <div class="col-md-2 sidebar p-3">
+        <h3 class="text-white mb-4">College Admin</h3>
+        <ul class="nav flex-column">
+          <li class="nav-item"><a href="#" class="nav-link active">Dashboard</a></li>
+          <li class="nav-item"><a href="#" class="nav-link">Students</a></li>
+          <li class="nav-item"><a href="#" class="nav-link">Faculty</a></li>
+          <li class="nav-item"><a href="#" class="nav-link">Departments</a></li>
+          <li class="nav-item"><a href="#" class="nav-link">Attendance</a></li>
+          <li class="nav-item"><a href="#" class="nav-link">Settings</a></li>
+        </ul>
+      </div>
+
+      <div class="col-md-10 p-4">
+        <div class="top-box mb-4">
+          <div class="row align-items-center">
+            <div class="col-md-6">
+              <h2>College Admin Dashboard</h2>
+            </div>
+            <div class="col-md-6 text-md-end">
+              <input type="text" class="form-control search-box" placeholder="Search">
+            </div>
+          </div>
+        </div>
+
+        <div class="row mb-4">
+          <div class="col-md-3 col-sm-6 mb-3">
+            <div class="card-box blue-box">
+              <h5>Total Students</h5>
+              <h3>1200</h3>
+            </div>
+          </div>
+          <div class="col-md-3 col-sm-6 mb-3">
+            <div class="card-box green-box">
+              <h5>Total Faculty</h5>
+              <h3>85</h3>
+            </div>
+          </div>
+          <div class="col-md-3 col-sm-6 mb-3">
+            <div class="card-box orange-box">
+              <h5>Departments</h5>
+              <h3>10</h3>
+            </div>
+          </div>
+          <div class="col-md-3 col-sm-6 mb-3">
+            <div class="card-box red-box">
+              <h5>New Admissions</h5>
+              <h3>150</h3>
+            </div>
+          </div>
+        </div>
+
+        <div class="table-section">
+          <h4 class="mb-3">Department Details</h4>
+          <div class="table-responsive">
+            <table class="table table-bordered">
+              <thead>
+                <tr>
+                  <th>Dept ID</th>
+                  <th>Department Name</th>
+                  <th>Head</th>
+                  <th>Students</th>
+                  <th>Faculty</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>D101</td>
+                  <td>Computer Science</td>
+                  <td>Dr. Patil</td>
+                  <td>300</td>
+                  <td>20</td>
+                </tr>
+                <tr>
+                  <td>D102</td>
+                  <td>Mechanical</td>
+                  <td>Dr. Sharma</td>
+                  <td>200</td>
+                  <td>15</td>
+                </tr>
+                <tr>
+                  <td>D103</td>
+                  <td>Civil</td>
+                  <td>Dr. Kulkarni</td>
+                  <td>180</td>
+                  <td>12</td>
+                </tr>
+                <tr>
+                  <td>D104</td>
+                  <td>Electronics</td>
+                  <td>Dr. Joshi</td>
+                  <td>220</td>
+                  <td>18</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
